@@ -1,13 +1,13 @@
 {
-  "fetched_at": "2026-12-01T07:01:21.446537-05:00",
+  "fetched_at": "2026-12-02T07:00:58.076718-05:00",
   "source": "Coweta County GA Public Records",
   "date_range": {
-    "start": "2026-11-28",
-    "end": "2026-12-01"
+    "start": "2026-11-29",
+    "end": "2026-12-02"
   },
   "run_window": {
-    "start": "2026-11-28",
-    "end": "2026-12-01"
+    "start": "2026-11-29",
+    "end": "2026-12-02"
   },
   "archive_range": {
     "start": "2026-10-02",
@@ -263,7 +263,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-02",
       "flags": [
         "Pre-foreclosure",
         "New this week"
@@ -305,7 +305,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-02",
       "flags": [
         "Pre-foreclosure",
         "New this week"
@@ -347,7 +347,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-02",
       "flags": [
         "Pre-foreclosure",
         "New this week"
