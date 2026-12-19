@@ -1,13 +1,13 @@
 {
-  "fetched_at": "2026-12-18T07:01:14.209001-05:00",
+  "fetched_at": "2026-12-19T07:01:39.797593-05:00",
   "source": "Coweta County GA Public Records",
   "date_range": {
-    "start": "2026-12-15",
-    "end": "2026-12-18"
+    "start": "2026-12-16",
+    "end": "2026-12-19"
   },
   "run_window": {
-    "start": "2026-12-15",
-    "end": "2026-12-18"
+    "start": "2026-12-16",
+    "end": "2026-12-19"
   },
   "archive_range": {
     "start": "2026-10-02",
@@ -15,7 +15,7 @@
   },
   "filed_range": {
     "start": "2026-09-26",
-    "end": "2026-12-12"
+    "end": "2026-12-19"
   },
   "new_this_run": 0,
   "archive_total": 24,
@@ -44,7 +44,7 @@
     "legal_notices": {
       "ok": true,
       "status": "ok",
-      "count": 8,
+      "count": 10,
       "error": ""
     },
     "tax_sales": {
@@ -231,6 +231,48 @@
       "first_seen": "2026-10-02"
     },
     {
+      "doc_num": "GPN-65dd39279ac8b0f0",
+      "doc_type": "Notice of Sale Under Power",
+      "filed": "2026-12-19",
+      "cat": "FC",
+      "cat_label": "Pre-Foreclosure",
+      "owner": "Mary Catherine Carter",
+      "parcel_owner": "",
+      "name_order": "natural",
+      "grantee": "",
+      "amount": null,
+      "legal": "The Newnan Times-Herald Saturday, December 19, 2026 City: Newnan County: Coweta CLASS:007 NOTICE OF SALE UNDER POWER COWETA COUNTY Pursuant to the Power of Sale contained in a Security Deed given by Mary Catherine Carter to Regions Bank d/b/a Regions Mortgage dated 5/12/2021 and recorded in Deed Book 5324 Page 190 Coweta County, Georgia records; as last transferred to or acq ... click 'view' to open the full text.",
+      "parcel_id": "",
+      "prop_address": "",
+      "prop_city": "",
+      "prop_state": "GA",
+      "prop_zip": "",
+      "pub_city": "Newnan",
+      "mail_address": "",
+      "mail_city": "",
+      "mail_state": "",
+      "mail_zip": "",
+      "owner_occupied": null,
+      "clerk_url": "https://www.georgiapublicnotice.com/search.aspx",
+      "source": "Georgia Public Notice (legal organ advertisement)",
+      "foreclosure_sale_date": "",
+      "tax_sale_date": "",
+      "years_delinquent": "",
+      "heirs_unknown": false,
+      "notice_number": "65dd39279ac8b0f0",
+      "status": "active",
+      "match_confidence": 0.0,
+      "match_method": "none",
+      "last_verified": "2026-12-19",
+      "flags": [
+        "Pre-foreclosure",
+        "New this week"
+      ],
+      "score": 65,
+      "county": "Coweta",
+      "first_seen": "2026-12-12"
+    },
+    {
       "doc_num": "GPN-24faa880f1156905",
       "doc_type": "Notice of Sale Under Power",
       "filed": "2026-12-12",
@@ -241,7 +283,7 @@
       "name_order": "natural",
       "grantee": "",
       "amount": null,
-      "legal": "The Newnan Times-Herald Saturday, December 12, 2026 City: Newnan County: Coweta CLASS:007 NOTICE OF SALE UNDER POWER COWETA COUNTY Pursuant to the Power of Sale contained in a Security Deed given by Allyn Glover and Dana Glover to Mortgage Electronic Registration Systems, Inc., as grantee, as nominee for DAS Acquisition Company, LLC, its successors and assigns dated 6/8/2022 ... click 'view' to open the full text.",
+      "legal": "The Newnan Times-Herald Saturday, December 19, 2026 City: Newnan County: Coweta CLASS:007 NOTICE OF SALE UNDER POWER COWETA COUNTY Pursuant to the Power of Sale contained in a Security Deed given by Allyn Glover and Dana Glover to Mortgage Electronic Registration Systems, Inc., as grantee, as nominee for DAS Acquisition Company, LLC, its successors and assigns dated 6/8/2022 ... click 'view' to open the full text.",
       "parcel_id": "",
       "prop_address": "",
       "prop_city": "",
@@ -263,7 +305,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-18",
+      "last_verified": "2026-12-19",
       "flags": [
         "Pre-foreclosure",
         "New this week"
@@ -305,7 +347,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-18",
+      "last_verified": "2026-12-19",
       "flags": [
         "Pre-foreclosure",
         "New this week"
@@ -325,7 +367,7 @@
       "name_order": "natural",
       "grantee": "",
       "amount": null,
-      "legal": "The Newnan Times-Herald Saturday, December 12, 2026 City: Newnan County: Coweta CLASS:007 Notice Of Sale Under Power Georgia, Coweta County TS #2026-29114-GA Under and by virtue of the Power of Sale contained in that certain Security Deed given by Holly L St George to Mortgage Electronic Registration Systems, Inc., as Grantor, as nominee for LoanUnited.com, LLC, its successo ... click 'view' to open the full text.",
+      "legal": "The Newnan Times-Herald Saturday, December 19, 2026 City: Newnan County: Coweta CLASS:007 Notice Of Sale Under Power Georgia, Coweta County TS #2026-29114-GA Under and by virtue of the Power of Sale contained in that certain Security Deed given by Holly L St George to Mortgage Electronic Registration Systems, Inc., as Grantor, as nominee for LoanUnited.com, LLC, its successo ... click 'view' to open the full text.",
       "parcel_id": "",
       "prop_address": "",
       "prop_city": "",
@@ -347,7 +389,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-18",
+      "last_verified": "2026-12-19",
       "flags": [
         "Pre-foreclosure",
         "New this week"
@@ -367,7 +409,7 @@
       "name_order": "natural",
       "grantee": "",
       "amount": null,
-      "legal": "The Newnan Times-Herald Saturday, December 12, 2026 City: Newnan County: Coweta CLASS:007 NOTICE OF SALE UNDER POWER COWETA COUNTY Pursuant to the Power of Sale contained in a Security Deed given by Norman R Cole to Mortgage Electronic Registration Systems, Inc., as grantee, as nominee for loanDepot.com, LLC, its successors and assigns dated 6/1/2022 and recorded in Deed Boo ... click 'view' to open the full text.",
+      "legal": "The Newnan Times-Herald Saturday, December 19, 2026 City: Newnan County: Coweta CLASS:007 NOTICE OF SALE UNDER POWER COWETA COUNTY Pursuant to the Power of Sale contained in a Security Deed given by Norman R Cole to Mortgage Electronic Registration Systems, Inc., as grantee, as nominee for loanDepot.com, LLC, its successors and assigns dated 6/1/2022 and recorded in Deed Boo ... click 'view' to open the full text.",
       "parcel_id": "",
       "prop_address": "",
       "prop_city": "",
@@ -389,7 +431,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-18",
+      "last_verified": "2026-12-19",
       "flags": [
         "Pre-foreclosure",
         "New this week"
@@ -409,7 +451,7 @@
       "name_order": "natural",
       "grantee": "",
       "amount": null,
-      "legal": "The Newnan Times-Herald Saturday, December 12, 2026 City: Newnan County: Coweta CLASS:007 NOTICE OF SALE UNDER POWER COWETA COUNTY Pursuant to the Power of Sale contained in a Security Deed given by Gerald P. Love to Mortgage Electronic Registration Systems, Inc., as grantee, as nominee for Mutual of Omaha Mortgage, Inc., its successors and assigns dated 2/22/2024 and record ... click 'view' to open the full text.",
+      "legal": "The Newnan Times-Herald Saturday, December 19, 2026 City: Newnan County: Coweta CLASS:007 NOTICE OF SALE UNDER POWER COWETA COUNTY Pursuant to the Power of Sale contained in a Security Deed given by Gerald P. Love to Mortgage Electronic Registration Systems, Inc., as grantee, as nominee for Mutual of Omaha Mortgage, Inc., its successors and assigns dated 2/22/2024 and record ... click 'view' to open the full text.",
       "parcel_id": "",
       "prop_address": "",
       "prop_city": "",
@@ -431,49 +473,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-18",
-      "flags": [
-        "Pre-foreclosure",
-        "New this week"
-      ],
-      "score": 65,
-      "county": "Coweta",
-      "first_seen": "2026-12-12"
-    },
-    {
-      "doc_num": "GPN-65dd39279ac8b0f0",
-      "doc_type": "Notice of Sale Under Power",
-      "filed": "2026-12-12",
-      "cat": "FC",
-      "cat_label": "Pre-Foreclosure",
-      "owner": "Mary Catherine Carter",
-      "parcel_owner": "",
-      "name_order": "natural",
-      "grantee": "",
-      "amount": null,
-      "legal": "The Newnan Times-Herald Saturday, December 12, 2026 City: Newnan County: Coweta CLASS:007 NOTICE OF SALE UNDER POWER COWETA COUNTY Pursuant to the Power of Sale contained in a Security Deed given by Mary Catherine Carter to Regions Bank d/b/a Regions Mortgage dated 5/12/2021 and recorded in Deed Book 5324 Page 190 Coweta County, Georgia records; as last transferred to or acq ... click 'view' to open the full text.",
-      "parcel_id": "",
-      "prop_address": "",
-      "prop_city": "",
-      "prop_state": "GA",
-      "prop_zip": "",
-      "pub_city": "Newnan",
-      "mail_address": "",
-      "mail_city": "",
-      "mail_state": "",
-      "mail_zip": "",
-      "owner_occupied": null,
-      "clerk_url": "https://www.georgiapublicnotice.com/search.aspx",
-      "source": "Georgia Public Notice (legal organ advertisement)",
-      "foreclosure_sale_date": "",
-      "tax_sale_date": "",
-      "years_delinquent": "",
-      "heirs_unknown": false,
-      "notice_number": "65dd39279ac8b0f0",
-      "status": "active",
-      "match_confidence": 0.0,
-      "match_method": "none",
-      "last_verified": "2026-12-18",
+      "last_verified": "2026-12-19",
       "flags": [
         "Pre-foreclosure",
         "New this week"
